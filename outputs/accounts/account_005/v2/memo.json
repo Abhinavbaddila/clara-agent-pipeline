@@ -1,0 +1,47 @@
+{
+    "account_id": "account_005",
+    "company_name": "omega fire defense",
+    "business_hours": {
+        "days": [
+            "monday",
+            "tuesday",
+            "wednesday",
+            "thursday",
+            "friday"
+        ],
+        "start": "8 am",
+        "end": "5 pm",
+        "timezone": ""
+    },
+    "office_address": "",
+    "services_supported": [
+        "sprinkler systems",
+        "fire alarm systems",
+        "fire extinguishers"
+    ],
+    "emergency_definition": [
+        "sprinkler leak",
+        "caller reports emergency"
+    ],
+    "emergency_routing_rules": {
+        "primary_contact": "",
+        "secondary_contact": "",
+        "routing_order": [],
+        "fallback_action": ""
+    },
+    "non_emergency_routing_rules": {
+        "collect_details": true,
+        "schedule_callback": true,
+        "dispatch_required": false
+    },
+    "call_transfer_rules": {
+        "timeout_seconds": 60,
+        "retry_attempts": 1,
+        "failure_message": "If transfer fails, apologize and assure follow-up."
+    },
+    "integration_constraints": [],
+    "after_hours_flow_summary": "",
+    "office_hours_flow_summary": "",
+    "questions_or_unknowns": [],
+    "notes": "Omega Fire Defense confirmed business hours Monday through Friday 8 AM to 5 PM.\n\nTimezone is America/New_York.\n\nEmergency alarm or sprinkler leak calls must transfer to the on call technician.\n\nIf the transfer fails after 60 seconds dispatch should be notified and the caller reassured."
+}

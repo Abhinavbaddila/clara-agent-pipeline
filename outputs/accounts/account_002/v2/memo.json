@@ -1,0 +1,48 @@
+{
+    "account_id": "account_002",
+    "company_name": "",
+    "business_hours": {
+        "days": [
+            "monday",
+            "tuesday",
+            "wednesday",
+            "thursday",
+            "friday"
+        ],
+        "start": "9 am",
+        "end": "6 pm",
+        "timezone": ""
+    },
+    "office_address": "",
+    "services_supported": [
+        "sprinkler systems",
+        "fire alarm systems"
+    ],
+    "emergency_definition": [
+        "sprinkler leak",
+        "caller reports emergency"
+    ],
+    "emergency_routing_rules": {
+        "primary_contact": "",
+        "secondary_contact": "",
+        "routing_order": [],
+        "fallback_action": ""
+    },
+    "non_emergency_routing_rules": {
+        "collect_details": true,
+        "schedule_callback": true,
+        "dispatch_required": false
+    },
+    "call_transfer_rules": {
+        "timeout_seconds": 60,
+        "retry_attempts": 1,
+        "failure_message": "If transfer fails, apologize and assure follow-up."
+    },
+    "integration_constraints": [],
+    "after_hours_flow_summary": "",
+    "office_hours_flow_summary": "",
+    "questions_or_unknowns": [
+        "company_name not mentioned"
+    ],
+    "notes": "For Beta Safety Systems we confirmed business hours Monday to Friday from 9 AM to 6 PM.\n\nThe timezone is America/Chicago.\n\nEmergency alarm triggers should transfer to the emergency technician immediately.\n\nIf transfer fails after 60 seconds the caller should be told that dispatch will call them back shortly."
+}

@@ -1,0 +1,9 @@
+During onboarding we confirmed that Alpha Fire Protection operates Monday through Friday from 8 AM to 6 PM.
+
+The company is located in New York and uses the America/New_York timezone.
+
+Emergency sprinkler calls must go directly to dispatch.
+
+Non emergency requests can be collected and scheduled during business hours.
+
+Never create sprinkler jobs automatically in ServiceTrade.

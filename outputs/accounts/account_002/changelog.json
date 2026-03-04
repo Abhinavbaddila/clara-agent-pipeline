@@ -1,0 +1,6 @@
+{
+    "notes": {
+        "old": "Generated from demo call transcript",
+        "new": "For Beta Safety Systems we confirmed business hours Monday to Friday from 9 AM to 6 PM.\n\nThe timezone is America/Chicago.\n\nEmergency alarm triggers should transfer to the emergency technician immediately.\n\nIf transfer fails after 60 seconds the caller should be told that dispatch will call them back shortly."
+    }
+}
